@@ -1,218 +1,274 @@
-# 🏋️ GymFlow — Gym Management & Operations SaaS
+# 🏋️ GYMFLOW
+### THE COMPLETE GYM OPERATIONS PLATFORM
 
 <p align="center">
-  <strong>One Platform. Complete Gym Management.</strong>
-  <br />
-  Manage memberships, payments, staff, payroll, and gym operations — all from one centralized dashboard.
+  <img src="https://img.shields.io/badge/GYMFLOW-GYM%20MANAGEMENT-FF6B35?style=for-the-badge&labelColor=171717" />
+  <img src="https://img.shields.io/badge/SAAS-MULTI--TENANT-252525?style=for-the-badge&labelColor=171717" />
+  <img src="https://img.shields.io/badge/STATUS-LIVE-16A34A?style=for-the-badge&labelColor=171717" />
 </p>
 
 <p align="center">
-  <a href="https://gym-f-low.vercel.app">🌐 Live Application</a> •
-  <a href="https://gymflow-15kv.onrender.com/docs">📚 API Documentation</a> •
-  <a href="https://gymflow-15kv.onrender.com/api/v1/health">💚 Backend Health</a>
+  <b>Run Your Gym. Not Your Paperwork.</b>
+  <br/>
+  A powerful, multi-tenant gym management and billing platform built to simplify memberships, payments, staff operations, payroll, and business management.
 </p>
 
 <p align="center">
-  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
-  ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
-  ![Deployment](https://img.shields.io/badge/Deployment-Vercel%20%7C%20Render-black)
+  <a href="https://gym-f-low.vercel.app"><b>🚀 LIVE DEMO</b></a>
+  &nbsp; • &nbsp;
+  <a href="https://gymflow-15kv.onrender.com/docs"><b>📖 API DOCUMENTATION</b></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Shubham46-glitch"><b>💻 GITHUB</b></a>
 </p>
 
 ---
 
-## 📌 Overview
+## ⚡ THE PROBLEM WE SOLVE
 
-**GymFlow** is a multi-tenant Gym Management & Billing SaaS platform designed to simplify everyday gym operations.
+Traditional gym management often means notebooks, Excel sheets, manual calculations, missed renewal dates, and scattered staff records.
 
-Many gyms still depend on notebooks, spreadsheets, and manual calculations to manage memberships, payments, renewals, and employee records.
+**GymFlow brings everything into one intelligent workspace.**
 
-GymFlow replaces these fragmented processes with a centralized digital management system.
-
-Gym owners can manage their entire gym workspace, while authorized staff members can access only the features and operations permitted by the owner.
-
-### 🌐 Live Deployment
-
-| Component | URL |
-|---|---|
-| Frontend | [GymFlow Web Application](https://gym-f-low.vercel.app) |
-| Backend | [FastAPI Backend](https://gymflow-15kv.onrender.com) |
-| API Documentation | [Swagger UI](https://gymflow-15kv.onrender.com/docs) |
-| Health Check | [Backend Status](https://gymflow-15kv.onrender.com/api/v1/health) |
+| Traditional Gym Management | With GymFlow |
+|:---|:---|
+| Manual member records | Centralized member directory |
+| Manual expiry tracking | Automated expiry monitoring |
+| Difficult payment calculations | Full & partial payment tracking |
+| Scattered payment records | Centralized financial ledger |
+| Manual staff coordination | Task & workforce management |
+| Manual salary calculations | Salary & payout tracking |
+| Forgotten reminders | Scheduled email notifications |
+| No operational insights | Analytics & business reports |
 
 ---
 
-## ✨ Key Features
+## 🌐 LIVE APPLICATION
 
-### 1. 🔐 Authentication & Access Control
-- Separate Gym Owner and Authorized Staff login.
-- Independent gym workspace registration.
-- Invite-only staff onboarding.
-- Unique Staff IDs and email OTP verification.
-- JWT access and refresh token authentication.
-- Secure password hashing using bcrypt.
-- Backend-enforced role-based permissions.
+<p align="center">
+  <a href="https://gym-f-low.vercel.app">
+    <img src="https://img.shields.io/badge/OPEN_GYMFLOW-FF6B35?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-### 2. 📊 Smart Operations Dashboard
-- Total active members and memberships.
-- Memberships expiring soon.
-- Revenue and collection analytics.
-- Outstanding payment overview.
-- Monthly revenue trends.
+| Service | Live URL |
+|:---|:---|
+| 🖥️ Frontend | [gym-f-low.vercel.app](https://gym-f-low.vercel.app) |
+| ⚙️ Backend API | [gymflow-15kv.onrender.com](https://gymflow-15kv.onrender.com) |
+| 📚 Swagger Documentation | [Explore API](https://gymflow-15kv.onrender.com/docs) |
+| 💚 Health Check | [API Status](https://gymflow-15kv.onrender.com/api/v1/health) |
+
+---
+
+# 🔥 CORE FEATURES
+
+## 01 — 📊 Executive Dashboard
+**Your entire gym at a glance.**
+
+- Active members and memberships.
+- Upcoming membership expiries.
+- Total collections and outstanding payments.
+- Revenue analytics and monthly trends.
 - Priority-based operational alerts.
+- Role-aware dashboard access.
 
-### 3. 👥 Member Management
-- Register and manage gym members.
-- Unique GymFlow member IDs.
-- Profile photographs and personal information.
-- Emergency contact details.
-- Detailed member profile modal.
-- Individual payment history.
-- Remaining balance tracking.
-- Downloadable PDF receipts.
+## 02 — 👥 Member Management
+**Every member. Every detail. One place.**
 
-### 4. 📅 Membership Management
-- Create monthly, quarterly, half-yearly, and annual plans.
+- Unique GymFlow Member IDs.
+- Member profile and photograph management.
+- Personal details and emergency contacts.
+- Walk-in member enrollment.
+- Membership and payment history.
+- Outstanding balance tracking.
+- Downloadable PDF payment receipts.
+
+## 03 — 💳 Smart Payment & Billing
+**Complete financial visibility. Zero confusion.**
+
+- Full and partial payment collection.
+- UPI, Cash, Card and Bank Transfer.
+- Automatic outstanding balance calculation.
+- PAID / PARTIALLY_PAID / PENDING / OVERDUE statuses.
+- Date-based payment filters.
+- PDF receipts and billing documents.
+- Owner-only payment reversal.
+- Immutable financial transaction records.
+
+## 04 — 🎫 Membership Management
+**Never miss a renewal again.**
+
+- Monthly, Quarterly, Half-Yearly and Annual plans.
 - Custom membership durations.
-- Assign memberships to members.
-- Membership renewal history.
+- Plan benefits and facility checklists.
+- Membership assignment and renewals.
+- Complete renewal history.
 - Freeze and unfreeze memberships.
 - Automatic expiry tracking.
-- Expiring tomorrow and upcoming expiry filters.
+- Expiring Tomorrow and Expiring Soon filters.
 
-### 5. 💳 Payment & Billing Management
-- Full and partial payment collection.
-- UPI, Cash, Card, and Bank Transfer.
-- Automatic outstanding balance calculation.
-- PAID, PARTIALLY_PAID, PENDING, and OVERDUE statuses.
-- Payment history and date-based filters.
-- PDF payment receipts.
-- Owner-only payment reversal functionality.
-- Immutable financial transaction history.
+## 05 — 🧑‍💼 Staff & Workforce Management
+**Manage your team, not just your members.**
 
-### 6. 🧑‍💼 Staff & Workforce Management
+| Module | What It Does |
+|:---|:---|
+| Staff Directory | Invite, edit, activate and manage employees |
+| Task Management | Assign tasks, priorities and deadlines |
+| Salary Management | Monthly/hourly salaries, bonuses and deductions |
+| Performance Analytics | Track staff productivity and operational metrics |
+| Activity Logs | Maintain an auditable activity history |
+| Permissions Matrix | Control granular staff access |
 
-A dedicated staff management workspace with six operational sections:
+Additional capabilities include partial salary payouts, downloadable salary slips, task progress updates, and completion notes.
 
-| Module | Capabilities |
-|---|---|
-| Staff Directory | Invite, edit, activate, deactivate, and manage staff |
-| Task Management | Assign tasks, deadlines, priorities, and track progress |
-| Salary Management | Monthly/hourly salary, bonuses, deductions, and partial payouts |
-| Performance Analytics | Track employee productivity and operational metrics |
-| Activity Logs | Maintain an auditable history of important activities |
-| Permissions Matrix | Configure granular staff access permissions |
+## 06 — 📧 Automated Email System
+**The right notification at the right time.**
 
-Additional capabilities:
-- Automated Staff ID generation.
-- Email OTP invitations.
-- Task completion notes.
-- Overdue task tracking.
-- Downloadable PDF salary slips.
-- Owner-controlled staff permissions.
-
-### 7. 📧 Email Notifications & Reminders
-- Automated membership expiry reminders.
+- Membership expiry reminders.
 - Enrollment confirmation emails.
-- PDF enrollment bills attached to emails.
-- Custom fee reminder emails.
-- Festival and occasion announcements.
-- Individual or bulk member email targeting.
+- PDF enrollment bills.
+- Custom fee reminders.
+- Festival and occasion broadcasts.
+- Individual and bulk member targeting.
 - Email delivery history.
-- Scheduled background notification jobs.
-- Failed email retry mechanism.
+- Scheduled jobs and retry handling.
 
-### 8. 📈 Reports & Analytics
-- Financial performance reports.
-- Revenue collection trends.
+## 07 — 📈 Reports & Business Insights
+**Understand how your gym is performing.**
+
+- Financial breakdowns.
+- Collection trends.
 - Outstanding payment analysis.
-- Membership-related insights.
-- Staff performance reports.
-- Custom date-based reporting.
+- Membership insights.
+- Staff performance metrics.
+- Custom date-based reports.
 
-### 9. ⚙️ Gym Settings
+## 08 — ⚙️ Gym Workspace Settings
 - Gym profile configuration.
 - Reminder preferences.
-- Owner-controlled operational settings.
-- Workspace-specific configuration.
+- Owner-controlled settings.
+- Independent gym workspace configuration.
 
 ---
 
-## 🛡️ Security & Architecture
+# 🛡️ BUILT WITH SECURITY AT ITS CORE
 
-GymFlow is designed with security and financial data integrity as core principles.
+GymFlow isn't just a dashboard. It is designed around strict data isolation, permissions, and financial integrity.
 
-**Multi-Tenant Data Isolation**
-- Every gym operates within its own isolated workspace.
-- Database operations are scoped using `gymId`.
-- Users cannot access another gym's members, payments, staff, or records.
+### 🏢 Multi-Tenant Architecture
+Each gym operates within its own isolated workspace.
 
-**Role-Based Access Control**
-- Separate Owner and Staff roles.
-- Granular permissions across 15 permission keys.
-- Authorization enforced at the backend API level.
-- Frontend navigation and actions adapt to user permissions.
+- Every operational record is scoped using `gymId`.
+- Independent gym workspaces.
+- No cross-gym data access.
+- Gym-scoped database repositories.
 
-**Secure Authentication**
-- bcrypt password hashing.
-- Signed JWT access and refresh tokens.
-- HttpOnly and Secure production cookies.
-- Token version-based session revocation.
-- Single-use, expiring email OTPs for staff activation.
+### 🔐 Role-Based Access Control
+- Separate Owner and Authorized Staff accounts.
+- Backend-enforced authorization.
+- 15 granular permission keys.
+- Owner-controlled staff access.
+- Invite-only staff registration.
 
-**Financial Integrity**
-- Monetary values stored as integer paise.
-- Independent membership and payment lifecycles.
-- Immutable payment transactions.
-- Owner-authorized reversal entries.
+### 💰 Financial Integrity
+- Integer-based paise storage.
+- Immutable transaction history.
+- Owner-only payment reversals.
 - Mandatory reversal reasons.
-- Audit logging for financial operations.
-- Idempotency protection against duplicate payment submissions.
+- Audit trails for financial operations.
+- Duplicate payment protection through idempotency keys.
+
+### 🔑 Authentication Security
+- bcrypt password hashing.
+- JWT access and refresh tokens.
+- HttpOnly authentication cookies.
+- Token version-based revocation.
+- Single-use expiring email OTPs.
 
 ---
 
-## 🛠️ Technology Stack
+# 🧰 TECHNOLOGY STACK
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React 19, TypeScript, Vite 8 |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,typescript,vite,tailwind,python,fastapi,mongodb,git,github" />
+</p>
+
+| Layer | Technology |
+|:---|:---|
+| Frontend | React 19, TypeScript |
+| Build Tool | Vite 8 |
 | Styling | Tailwind CSS v4 |
 | Routing | React Router 7 |
-| Charts | Recharts 3 |
+| Data Visualization | Recharts 3 |
 | Icons | Lucide React |
 | Backend | Python, FastAPI |
-| Database | MongoDB Atlas, PyMongo |
+| Database | MongoDB Atlas |
+| Database Driver | PyMongo |
 | Validation | Pydantic v2 |
 | Authentication | PyJWT, bcrypt |
 | PDF Generation | ReportLab |
-| Email Service | SMTP, smtplib, MIME HTML |
+| Email | SMTP, smtplib, MIME HTML |
 | Background Jobs | APScheduler |
-| Frontend Hosting | Vercel |
-| Backend Hosting | Render |
-| Version Control | Git & GitHub |
+| Deployment | Vercel & Render |
 
 ---
 
-## 🏗️ Project Architecture
+# 🏗️ SYSTEM ARCHITECTURE
+
+```text
+                 ┌─────────────────────────┐
+                 │       GYMFLOW WEB       │
+                 │    React + TypeScript   │
+                 └────────────┬────────────┘
+                              │
+                         REST API
+                              │
+                 ┌────────────▼────────────┐
+                 │      FASTAPI SERVER     │
+                 │                         │
+                 │  Authentication & RBAC  │
+                 │  Business Logic         │
+                 │  Gym-Scoped Operations  │
+                 └────────────┬────────────┘
+                              │
+                  ┌───────────▼───────────┐
+                  │      MONGODB ATLAS    │
+                  │                       │
+                  │  Users & Gyms         │
+                  │  Members & Plans      │
+                  │  Payments & Ledger    │
+                  │  Staff & Payroll      │
+                  │  Tasks & Audit Logs   │
+                  └───────────────────────┘
+                              │
+                 ┌────────────▼────────────┐
+                 │   BACKGROUND SERVICES  │
+                 │                         │
+                 │  APScheduler            │
+                 │  SMTP Email             │
+                 │  ReportLab PDFs         │
+                 └─────────────────────────┘
+```
+
+---
+
+# 📂 PROJECT STRUCTURE
 
 ```text
 GymFlow/
 │
 ├── backend/
 │   ├── app/
-│   │   ├── core/           # Configuration & security
+│   │   ├── core/           # Settings & security
 │   │   ├── db/             # MongoDB connection & indexes
 │   │   ├── deps/           # Authentication & RBAC
-│   │   ├── jobs/           # Scheduled background jobs
-│   │   ├── repositories/   # Gym-scoped database operations
+│   │   ├── jobs/           # Background schedulers
+│   │   ├── repositories/   # Gym-scoped data access
 │   │   ├── routers/        # REST API endpoints
 │   │   ├── schemas/        # Pydantic models
 │   │   └── services/       # Business logic & integrations
 │   │
-│   ├── scripts/            # Database seed utilities
-│   ├── tests/              # Backend test suites
+│   ├── scripts/
+│   ├── tests/
 │   ├── render.yaml
 │   ├── requirements.txt
 │   └── .env.example
@@ -220,15 +276,14 @@ GymFlow/
 ├── frontend/
 │   ├── public/
 │   │   └── images/
-│   │
 │   ├── src/
-│   │   ├── components/     # Reusable UI components
-│   │   ├── context/        # Global application state
-│   │   ├── layouts/        # Dashboard layouts
-│   │   ├── pages/          # Application pages
-│   │   ├── services/       # Typed API clients
-│   │   ├── types/          # TypeScript interfaces
-│   │   └── utils/          # Helper functions
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── types/
+│   │   └── utils/
 │   │
 │   ├── vercel.json
 │   ├── package.json
@@ -240,44 +295,35 @@ GymFlow/
 
 ---
 
-## 🔌 API Overview
+# 🔌 REST API MODULES
 
-Base URL:
+**API Base Path:** `/api/v1`
 
-```text
-/api/v1
-```
+| Module | Base Endpoint | Operations |
+|:---|:---|:---|
+| Health | `/health` | Service & database status |
+| Authentication | `/auth` | Register, login, refresh, logout |
+| Members | `/members` | Create, update, search, payment history |
+| Plans | `/plans` | Create, manage, activate, archive |
+| Memberships | `/memberships` | Assign, renew, freeze, unfreeze |
+| Payments | `/payments` | Collect, stats, receipts, reversals |
+| Staff | `/staff` | Staff, tasks, salary, permissions |
+| Notifications | `/notifications` | Enrollment, reminders, broadcasts |
 
-| Module | Endpoint | Functionality |
-|---|---|---|
-| Health | `/health` | API and database status |
-| Authentication | `/auth` | Registration, login, refresh, logout |
-| Members | `/members` | Member registration and management |
-| Plans | `/plans` | Membership plan management |
-| Memberships | `/memberships` | Assignment, renewal, freezing |
-| Payments | `/payments` | Transactions, statistics, receipts, reversals |
-| Staff | `/staff` | Staff, tasks, salaries, permissions |
-| Notifications | `/notifications` | Email reminders and notifications |
-
-Interactive API documentation is available through FastAPI Swagger UI:
-
-[Explore GymFlow API Documentation](https://gymflow-15kv.onrender.com/docs)
+📖 **Interactive API Documentation:** [Swagger UI](https://gymflow-15kv.onrender.com/docs)
 
 ---
 
-## 🚀 Local Installation & Setup
+# 🚀 RUN LOCALLY
 
 ### Prerequisites
-
-Make sure you have installed:
 
 - Python 3.11+
 - Node.js 20+
 - npm
 - MongoDB Atlas account
-- Git
 
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/Shubham46-glitch/GymFlow.git
@@ -285,47 +331,21 @@ git clone https://github.com/Shubham46-glitch/GymFlow.git
 cd GymFlow
 ```
 
-### 2. Backend Setup
+### 2. Configure Backend
 
 ```bash
 cd backend
 
 python -m venv .venv
-```
 
-Activate the virtual environment:
-
-**Windows**
-
-```bash
+# Windows
 .venv\Scripts\activate
-```
 
-**macOS / Linux**
-
-```bash
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-Create the environment file:
-
-```bash
-copy .env.example .env
-```
-
-For macOS/Linux:
-
-```bash
-cp .env.example .env
-```
-
-Configure `backend/.env`:
+Create `backend/.env`:
 
 ```env
 APP_NAME=GymFlow API
@@ -334,11 +354,11 @@ PORT=8000
 
 CORS_ORIGINS=["http://localhost:5173"]
 
-MONGODB_URI=your_mongodb_atlas_connection_string
+MONGODB_URI=your_mongodb_connection_string
 MONGODB_DB_NAME=gymflow
 
-JWT_ACCESS_SECRET=your_64_char_random_secret
-JWT_REFRESH_SECRET=your_other_64_char_random_secret
+JWT_ACCESS_SECRET=your_access_secret
+JWT_REFRESH_SECRET=your_refresh_secret
 
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
@@ -355,13 +375,7 @@ Start the backend:
 uvicorn app.main:app --reload --port 8000
 ```
 
-Backend will run at:
-
-```text
-http://localhost:8000
-```
-
-### 3. Frontend Setup
+### 3. Configure Frontend
 
 Open another terminal:
 
@@ -371,13 +385,7 @@ cd frontend
 npm install
 ```
 
-Create the environment file:
-
-```bash
-copy .env.example .env
-```
-
-Configure `frontend/.env`:
+Create `frontend/.env`:
 
 ```env
 VITE_API_BASE_URL=http://localhost:8000
@@ -389,113 +397,125 @@ Start the frontend:
 npm run dev
 ```
 
-Frontend will run at:
+**Application:** `http://localhost:5173`
 
-```text
-http://localhost:5173
-```
+**API:** `http://localhost:8000`
 
----
+### 4. Verify Build & Tests
 
-## 🧪 Testing & Build Verification
-
-### Backend Tests
+Backend:
 
 ```bash
 cd backend
-
 pytest
 ```
 
-### Frontend Production Build
+Frontend:
 
 ```bash
 cd frontend
-
 npm run build
 ```
 
 ---
 
-## ☁️ Production Deployment
+# ☁️ DEPLOYMENT
 
-GymFlow uses the following deployment architecture:
-
-| Service | Platform |
-|---|---|
+| Component | Hosting |
+|:---|:---|
 | Frontend | Vercel |
-| Backend API | Render |
+| Backend | Render |
 | Database | MongoDB Atlas |
 
-### MongoDB Atlas
-1. Create a MongoDB Atlas cluster.
-2. Configure database network access for the backend deployment.
-3. Add the connection string to Render environment variables.
+### Render Backend Configuration
 
-### Backend — Render
-- Root Directory: `backend`
-- Build Command: `pip install -r requirements.txt`
-- Start Command:
+```text
+Root Directory: backend
 
-```bash
+Build Command:
+pip install -r requirements.txt
+
+Start Command:
 uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+Health Check:
+/api/v1/health
 ```
 
-- Health Check: `/api/v1/health`
+### Vercel Frontend Configuration
 
-Configure all required production environment variables.
+```text
+Root Directory: frontend
 
-### Frontend — Vercel
-- Root Directory: `frontend`
-- Build Command: `npm run build`
-- Output Directory: `dist`
+Build Command:
+npm run build
 
-Environment variable:
+Output Directory:
+dist
+```
+
+Set the production environment variable:
 
 ```env
 VITE_API_BASE_URL=https://gymflow-15kv.onrender.com
 ```
 
----
-
-## 🎯 Project Objectives
-
-GymFlow aims to:
-
-- Digitize traditional gym management workflows.
-- Simplify membership and renewal tracking.
-- Reduce manual payment calculation errors.
-- Improve financial transparency.
-- Streamline staff operations and payroll.
-- Automate membership notifications.
-- Provide secure, independent workspaces for multiple gyms.
+Configure the production CORS origins, database connection, JWT secrets, and SMTP credentials in Render.
 
 ---
 
-## 🔮 Future Enhancements
+# 🎯 DESIGN PHILOSOPHY
 
-Potential areas for future development:
+GymFlow follows four important principles:
 
-- Advanced business intelligence and forecasting.
-- Multi-branch gym management.
-- Enhanced financial reporting.
-- Additional notification integrations.
-- Subscription-based SaaS billing for gym owners.
+| Principle | Description |
+|:---|:---|
+| Simplicity | Make everyday gym operations easier |
+| Security | Keep gym workspaces and data isolated |
+| Transparency | Maintain clear payment and salary records |
+| Automation | Reduce repetitive manual work |
+
+**Important Scope Decisions**
+
+- GymFlow is exclusively an Owner and Authorized Staff portal.
+- Gym members do not have login accounts.
+- No attendance, QR scanning, or biometric tracking module.
+- Membership and payment statuses operate independently.
 
 ---
 
-## 👨‍💻 Developer
+# 🔮 FUTURE ROADMAP
 
-**Shubham Baikar**
+Potential future improvements:
 
-B.Tech — Information Technology
+- Advanced revenue forecasting.
+- Multi-branch gym operations.
+- Enhanced business intelligence.
+- More notification integrations.
+- SaaS subscription and billing for gym owners.
 
-- GitHub: [@Shubham46-glitch](https://github.com/Shubham46-glitch)
+---
+
+# 👨‍💻 BUILT BY
+
+<p align="center">
+  <b>SHUBHAM BAIKAR</b>
+  <br/>
+  B.Tech — Information Technology
+  <br/><br/>
+  <a href="https://github.com/Shubham46-glitch">
+    <img src="https://img.shields.io/badge/GitHub-Shubham46--glitch-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <strong>GymFlow — Simplifying Gym Operations, One Workspace at a Time.</strong>
-  <br />
-  Built with ❤️ using React, Python, FastAPI & MongoDB.
+  <img src="https://img.shields.io/badge/POWERED_BY-REACT_%7C_FASTAPI_%7C_MONGODB-FF6B35?style=for-the-badge" />
+  <br/><br/>
+  <b>GYMFLOW</b>
+  <br/>
+  <i>Less Paperwork. More Progress. Better Gym Management.</i>
+  <br/><br/>
+  ⭐ If you find GymFlow interesting, consider giving this project a star!
 </p>
